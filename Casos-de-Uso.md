@@ -1,4 +1,4 @@
-# Casos de Uso del sistema Sisfact
+# Casos de Uso del sistema SistemaFact
 A partir de los formularios y el código del repositorio FacturasVB6 se pueden identificar cuatro casos de uso principales. Cada uno representa una tarea que el sistema permite realizar a los usuarios que inician sesión.
 ## CU01 - Gestionar clientes
 * **Actor principal:** empleado administrativo o responsable de ventas.
